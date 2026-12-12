@@ -1,0 +1,27 @@
+{
+  "before": [
+    {
+      "engine": "A",
+      "mode": "web",
+      "locale": "pt-BR",
+      "prompt": "Quem contratar para revisar uma loja?",
+      "recommended": false
+    },
+    {
+      "engine": "B",
+      "mode": "web",
+      "locale": "pt-BR",
+      "prompt": "Quem contratar para revisar uma loja?",
+      "recommended": null
+    }
+  ],
+  "after": [
+    {
+      "engine": "A",
+      "mode": "web",
+      "locale": "pt-BR",
+      "prompt": "Quem contratar para revisar uma loja?",
+      "recommended": true
+    }
+  ]
+}

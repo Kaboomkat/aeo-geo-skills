@@ -1,0 +1,21 @@
+[
+  {
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "#org",
+        "name": "A"
+      },
+      {
+        "@type": "Article",
+        "author": {
+          "@id": "#autor"
+        }
+      }
+    ]
+  },
+  {
+    "@id": "#org",
+    "name": "B"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "root": "https://example.org/",
+  "pages": [
+    "/",
+    "/docs/",
+    "/docs/teste",
+    "/isolada"
+  ],
+  "links": [
+    [
+      "/",
+      "/docs/"
+    ],
+    [
+      "/docs/",
+      "teste#topo"
+    ],
+    [
+      "/docs/teste",
+      "/"
+    ],
+    [
+      "/isolada",
+      "/isolada"
+    ],
+    [
+      "/",
+      "/antiga"
+    ]
+  ]
+}

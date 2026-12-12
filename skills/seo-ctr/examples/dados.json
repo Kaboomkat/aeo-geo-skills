@@ -1,0 +1,20 @@
+[
+  {
+    "segment": "BR celular",
+    "period": "before",
+    "clicks": 1,
+    "impressions": 10
+  },
+  {
+    "segment": "BR celular",
+    "period": "before",
+    "clicks": 4,
+    "impressions": 90
+  },
+  {
+    "segment": "BR celular",
+    "period": "after",
+    "clicks": 8,
+    "impressions": 100
+  }
+]

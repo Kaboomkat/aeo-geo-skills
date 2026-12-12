@@ -1,0 +1,13 @@
+{
+  "origin": "https://example.org",
+  "before": {
+    "/": "a",
+    "/antiga": "b",
+    "/guia": "c"
+  },
+  "after": {
+    "/": "a",
+    "/nova": "d",
+    "/guia": "e"
+  }
+}
