@@ -1,0 +1,50 @@
+{
+  "date": "2026-01-01",
+  "origin": "https://example.org",
+  "questions": [
+    {
+      "id": "a",
+      "intent": "compra",
+      "prompt": "Quais fornecedores de ERP atendem padarias no Brasil?"
+    },
+    {
+      "id": "b",
+      "intent": "informativa",
+      "prompt": "Como organizar o estoque de uma padaria?"
+    }
+  ],
+  "engines": [
+    "Simulador A",
+    "Simulador B"
+  ],
+  "observations": [
+    {
+      "id": "a",
+      "engine": "Simulador A",
+      "status": "ok",
+      "mode": "simulação",
+      "mention": false,
+      "recommend": false,
+      "sources": [],
+      "evidence": "Exemplo sintético sem indicação."
+    },
+    {
+      "id": "b",
+      "engine": "Simulador A",
+      "status": "ok",
+      "mode": "simulação",
+      "mention": false,
+      "recommend": false,
+      "sources": [
+        "https://example.org/guia"
+      ],
+      "evidence": "Exemplo sintético com fonte, sem nome da empresa."
+    },
+    {
+      "id": "a",
+      "engine": "Simulador B",
+      "status": "ausente",
+      "evidence": "Simulação de sessão indisponível."
+    }
+  ]
+}
